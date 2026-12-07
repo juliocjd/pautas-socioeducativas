@@ -210,17 +210,6 @@
       "situacao": "Exercício"
     },
     {
-      "id": "204571",
-      "nome": "Alex Santana",
-      "partido": "REPUBLICANOS",
-      "uf": "BA",
-      "email": "dep.alexsantana@camara.leg.br",
-      "telefone_gabinete": "3215-5541",
-      "sexo": "M",
-      "casa": "Câmara",
-      "situacao": "Exercício"
-    },
-    {
       "id": "220542",
       "nome": "Alexandre Guimarães",
       "partido": "MDB",
@@ -2212,17 +2201,6 @@
       "situacao": "Exercício"
     },
     {
-      "id": "74454",
-      "nome": "Eunício Oliveira",
-      "partido": "MDB",
-      "uf": "CE",
-      "email": "dep.euniciooliveira@camara.leg.br",
-      "telefone_gabinete": "3215-5965",
-      "sexo": "M",
-      "casa": "Câmara",
-      "situacao": "Exercício"
-    },
-    {
       "id": "178871",
       "nome": "Evair Vieira de Melo",
       "partido": "REPUBLICANOS",
@@ -4082,12 +4060,23 @@
       "situacao": "Exercício"
     },
     {
+      "id": "204558",
+      "nome": "Marcelo Nilo",
+      "partido": "REPUBLICANOS",
+      "uf": "BA",
+      "email": "dep.marcelonilo@camara.leg.br",
+      "telefone_gabinete": "3215-5541",
+      "sexo": "M",
+      "casa": "Câmara",
+      "situacao": "Exercício"
+    },
+    {
       "id": "160161",
       "nome": "Marcelo Queiroz",
       "partido": "PSDB",
       "uf": "RJ",
       "email": "dep.marceloqueiroz@camara.leg.br",
-      "telefone_gabinete": "3215-5929",
+      "telefone_gabinete": "3215-5496",
       "sexo": "M",
       "casa": "Câmara",
       "situacao": "Exercício"
@@ -4505,7 +4494,7 @@
       "partido": "PSDB",
       "uf": "RJ",
       "email": "dep.murillogouvea@camara.leg.br",
-      "telefone_gabinete": "3215-5496",
+      "telefone_gabinete": "3215-5929",
       "sexo": "M",
       "casa": "Câmara",
       "situacao": "Exercício"
@@ -4595,6 +4584,17 @@
       "email": "dep.nataliabonavides@camara.leg.br",
       "telefone_gabinete": "3215-5748",
       "sexo": "F",
+      "casa": "Câmara",
+      "situacao": "Exercício"
+    },
+    {
+      "id": "233218",
+      "nome": "Nelinho Freitas",
+      "partido": "MDB",
+      "uf": "CE",
+      "email": "dep.nelinhofreitas@camara.leg.br",
+      "telefone_gabinete": "3215-5917",
+      "sexo": "M",
       "casa": "Câmara",
       "situacao": "Exercício"
     },
@@ -6535,7 +6535,7 @@
       "situacao": "Exercício"
     }
   ],
-  "ultima_atualizacao": "2026-11-30T12:58:56.840137",
+  "ultima_atualizacao": "2026-12-07T12:44:06.584200",
   "total_deputados": 513,
   "total_senadores": 81
 }
