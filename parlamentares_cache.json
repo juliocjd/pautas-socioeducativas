@@ -1112,17 +1112,6 @@
       "situacao": "Exercício"
     },
     {
-      "id": "SEN-739",
-      "nome": "Ciro Nogueira",
-      "partido": "PP",
-      "uf": "PI",
-      "email": "",
-      "telefone_gabinete": "",
-      "sexo": "",
-      "casa": "Senado",
-      "situacao": "Exercício"
-    },
-    {
       "id": "220665",
       "nome": "Clarissa Tércio",
       "partido": "PP",
@@ -1337,7 +1326,7 @@
       "partido": "PCdoB",
       "uf": "RS",
       "email": "dep.daianasantos@camara.leg.br",
-      "telefone_gabinete": "3215-5901",
+      "telefone_gabinete": "3215-5962",
       "sexo": "F",
       "casa": "Câmara",
       "situacao": "Exercício"
@@ -2007,6 +1996,17 @@
       "nome": "Eduardo Braga",
       "partido": "MDB",
       "uf": "AM",
+      "email": "",
+      "telefone_gabinete": "",
+      "sexo": "",
+      "casa": "Senado",
+      "situacao": "Exercício"
+    },
+    {
+      "id": "SEN-5976",
+      "nome": "Eduardo Girão",
+      "partido": "NOVO",
+      "uf": "CE",
       "email": "",
       "telefone_gabinete": "",
       "sexo": "",
@@ -4478,12 +4478,23 @@
       "situacao": "Exercício"
     },
     {
+      "id": "238160",
+      "nome": "Moaceny Félix",
+      "partido": "MDB",
+      "uf": "CE",
+      "email": "dep.moacenyfelix@camara.leg.br",
+      "telefone_gabinete": "3215-5917",
+      "sexo": "M",
+      "casa": "Câmara",
+      "situacao": "Exercício"
+    },
+    {
       "id": "178997",
       "nome": "Moses Rodrigues",
       "partido": "UNIÃO",
       "uf": "CE",
       "email": "dep.mosesrodrigues@camara.leg.br",
-      "telefone_gabinete": "3215-5809",
+      "telefone_gabinete": "3215-5746",
       "sexo": "M",
       "casa": "Câmara",
       "situacao": "Exercício"
@@ -4588,17 +4599,6 @@
       "situacao": "Exercício"
     },
     {
-      "id": "233218",
-      "nome": "Nelinho Freitas",
-      "partido": "MDB",
-      "uf": "CE",
-      "email": "dep.nelinhofreitas@camara.leg.br",
-      "telefone_gabinete": "3215-5917",
-      "sexo": "M",
-      "casa": "Câmara",
-      "situacao": "Exercício"
-    },
-    {
       "id": "SEN-5985",
       "nome": "Nelsinho Trad",
       "partido": "PSD",
@@ -4659,7 +4659,7 @@
       "partido": "PL",
       "uf": "RR",
       "email": "dep.nicoletti@camara.leg.br",
-      "telefone_gabinete": "3215-5746",
+      "telefone_gabinete": "3215-5809",
       "sexo": "M",
       "casa": "Câmara",
       "situacao": "Exercício"
@@ -5209,7 +5209,7 @@
       "partido": "MDB",
       "uf": "AL",
       "email": "dep.rafaelbrito@camara.leg.br",
-      "telefone_gabinete": "3215-5462",
+      "telefone_gabinete": "3215-5291",
       "sexo": "M",
       "casa": "Câmara",
       "situacao": "Exercício"
@@ -5798,17 +5798,6 @@
       "situacao": "Exercício"
     },
     {
-      "id": "SEN-5974",
-      "nome": "Sargento Reginauro",
-      "partido": "PSDB",
-      "uf": "CE",
-      "email": "",
-      "telefone_gabinete": "",
-      "sexo": "",
-      "casa": "Senado",
-      "situacao": "Exercício"
-    },
-    {
       "id": "220713",
       "nome": "Saullo Vianna",
       "partido": "MDB",
@@ -6111,7 +6100,7 @@
       "partido": "REPUBLICANOS",
       "uf": "SE",
       "email": "dep.thiagodejoaldo@camara.leg.br",
-      "telefone_gabinete": "3215-5291",
+      "telefone_gabinete": "3215-5462",
       "sexo": "M",
       "casa": "Câmara",
       "situacao": "Exercício"
@@ -6441,7 +6430,7 @@
       "partido": "PL",
       "uf": "RS",
       "email": "dep.zucco@camara.leg.br",
-      "telefone_gabinete": "3215-5962",
+      "telefone_gabinete": "3215-5901",
       "sexo": "M",
       "casa": "Câmara",
       "situacao": "Exercício"
@@ -6535,7 +6524,7 @@
       "situacao": "Exercício"
     }
   ],
-  "ultima_atualizacao": "2026-12-07T12:44:06.584200",
+  "ultima_atualizacao": "2026-12-14T18:34:12.775980",
   "total_deputados": 513,
-  "total_senadores": 81
+  "total_senadores": 80
 }
