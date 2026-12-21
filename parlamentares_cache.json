@@ -1436,7 +1436,7 @@
       "partido": "PSDB",
       "uf": "RS",
       "email": "dep.danieltrzeciak@camara.leg.br",
-      "telefone_gabinete": "3215-5924",
+      "telefone_gabinete": "3215-5919",
       "sexo": "M",
       "casa": "Câmara",
       "situacao": "Exercício"
@@ -1785,7 +1785,7 @@
     {
       "id": "220573",
       "nome": "Dorinaldo Malafaia",
-      "partido": "PDT",
+      "partido": "PT",
       "uf": "AP",
       "email": "dep.dorinaldomalafaia@camara.leg.br",
       "telefone_gabinete": "3215-5733",
@@ -2569,7 +2569,7 @@
       "partido": "PL",
       "uf": "RJ",
       "email": "dep.generalpazuello@camara.leg.br",
-      "telefone_gabinete": "3215-5919",
+      "telefone_gabinete": "3215-5924",
       "sexo": "M",
       "casa": "Câmara",
       "situacao": "Exercício"
@@ -2616,6 +2616,17 @@
       "telefone_gabinete": "3215-5308",
       "sexo": "M",
       "casa": "Câmara",
+      "situacao": "Exercício"
+    },
+    {
+      "id": "SEN-5900",
+      "nome": "Gil Paraibano",
+      "partido": "PP",
+      "uf": "PI",
+      "email": "",
+      "telefone_gabinete": "",
+      "sexo": "",
+      "casa": "Senado",
       "situacao": "Exercício"
     },
     {
@@ -4634,7 +4645,7 @@
     {
       "id": "220703",
       "nome": "Neto Carletto",
-      "partido": "AVANTE",
+      "partido": "PODE",
       "uf": "BA",
       "email": "dep.netocarletto@camara.leg.br",
       "telefone_gabinete": "3215-5262",
@@ -6524,7 +6535,7 @@
       "situacao": "Exercício"
     }
   ],
-  "ultima_atualizacao": "2026-12-14T18:34:12.775980",
+  "ultima_atualizacao": "2026-12-21T10:07:04.513922",
   "total_deputados": 513,
-  "total_senadores": 80
+  "total_senadores": 81
 }
